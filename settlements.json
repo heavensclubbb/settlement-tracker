@@ -229,8 +229,8 @@
     "confidence": 0.9,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-11-12T21:19:14.820655+00:00",
-    "status": "live"
+    "last_verified_at": "2026-12-13T03:34:44.481323+00:00",
+    "status": "closed"
   },
   "https://domesticairclass.com/": {
     "case_name": "Domestic Flight Antitrust Class Action Settlement",
@@ -241,8 +241,8 @@
     },
     "eligibility_criteria": "This settlement covers those who bought domestic airline tickets from Delta, Southwest, United, Continental, or US Airways between July 1, 2011 and December 2017 and between July 1, 2011 and June 14, 2018 from American Airlines.",
     "eligibility_source_quote": "This settlement covers those who bought domestic airline tickets from Delta, Southwest, United, Continental, or US Airways between July 1, 2011 and December 2017 and between July 1, 2011 and June 14, 2018 from American Airlines.",
-    "proof_required": "attestation",
-    "proof_details": "Listed as N/A on card",
+    "proof_required": "none",
+    "proof_details": null,
     "payout_structure": "unknown",
     "payout_amount": {
       "min": null,
@@ -252,10 +252,10 @@
     "claim_deadline": null,
     "claim_form_url": "https://domesticairclass.com/",
     "is_closed": false,
-    "confidence": 0.65,
+    "confidence": 0.7,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-11-12T21:19:14.820655+00:00",
+    "last_verified_at": "2026-12-13T03:34:44.481323+00:00",
     "status": "live"
   },
   "http://www.certainteedshinglesettlement.com/index.cfm": {
@@ -278,10 +278,10 @@
     "claim_deadline": null,
     "claim_form_url": "http://www.certainteedshinglesettlement.com/index.cfm",
     "is_closed": false,
-    "confidence": 0.7,
+    "confidence": 0.6,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-11-12T21:19:14.820655+00:00",
+    "last_verified_at": "2026-12-13T03:34:44.481323+00:00",
     "status": "live"
   },
   "http://www.pexsystemsettlement.com/": {
@@ -304,10 +304,10 @@
     "claim_deadline": null,
     "claim_form_url": "http://www.pexsystemsettlement.com/",
     "is_closed": false,
-    "confidence": 0.7,
+    "confidence": 0.6,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-11-12T21:19:14.820655+00:00",
+    "last_verified_at": "2026-12-13T03:34:44.481323+00:00",
     "status": "live"
   },
   "https://www.zonoliteatticinsulation.com/Hm1.aspx": {
@@ -330,10 +330,10 @@
     "claim_deadline": null,
     "claim_form_url": "https://www.zonoliteatticinsulation.com/Hm1.aspx",
     "is_closed": false,
-    "confidence": 0.7,
+    "confidence": 0.6,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-11-12T21:19:14.820655+00:00",
+    "last_verified_at": "2026-12-13T03:34:44.481323+00:00",
     "status": "live"
   },
   "http://fordtransmissionsettlement.com/": {
@@ -356,10 +356,10 @@
     "claim_deadline": null,
     "claim_form_url": "http://fordtransmissionsettlement.com/",
     "is_closed": false,
-    "confidence": 0.75,
+    "confidence": 0.6,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-11-12T21:19:14.820655+00:00",
+    "last_verified_at": "2026-12-13T03:34:44.481323+00:00",
     "status": "live"
   },
   "https://www.steamerrecallsettlement.com/": {
@@ -382,10 +382,10 @@
     "claim_deadline": null,
     "claim_form_url": "https://www.steamerrecallsettlement.com/",
     "is_closed": false,
-    "confidence": 0.75,
+    "confidence": 0.7,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-11-12T21:19:14.820655+00:00",
+    "last_verified_at": "2026-12-13T03:34:44.481323+00:00",
     "status": "live"
   },
   "http://www.roguepathfinderqx60cvtsettlement.com/": {
@@ -408,10 +408,10 @@
     "claim_deadline": null,
     "claim_form_url": "http://www.roguepathfinderqx60cvtsettlement.com/",
     "is_closed": false,
-    "confidence": 0.8,
+    "confidence": 0.7,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-11-12T21:19:14.820655+00:00",
+    "last_verified_at": "2026-12-13T03:34:44.481323+00:00",
     "status": "live"
   },
   "https://www.theranoslawsuit.com/": {
@@ -423,9 +423,9 @@
     },
     "eligibility_criteria": "If you paid for Theranos blood testing services out-of-pocket, through health insurance, or through any other source between November 2013 and June 2016, you may be included in this settlement.",
     "eligibility_source_quote": "If you paid for Theranos blood testing services out-of-pocket, through health insurance, or through any other source between November 2013 and June 2016, you may be included in this settlement.",
-    "proof_required": "attestation",
-    "proof_details": "Listed as N/A on card",
-    "payout_structure": "flat",
+    "proof_required": "none",
+    "proof_details": null,
+    "payout_structure": "range",
     "payout_amount": {
       "min": 10,
       "max": null,
@@ -434,10 +434,10 @@
     "claim_deadline": null,
     "claim_form_url": "https://www.theranoslawsuit.com/",
     "is_closed": false,
-    "confidence": 0.75,
+    "confidence": 0.7,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-11-12T21:19:14.820655+00:00",
+    "last_verified_at": "2026-12-13T03:34:44.481323+00:00",
     "status": "live"
   },
   "http://www.boohoonationwidepricingsettlement.com/": {
@@ -449,21 +449,21 @@
     },
     "eligibility_criteria": "You may be included in this settlement if you bought products from Boohoo, BoohooMAN, PrettyLittleThing or Nasty Gal outside of California between April 1, 2016 and June 17, 2022.",
     "eligibility_source_quote": "You may be included in this settlement if you bought products from Boohoo, BoohooMAN, PrettyLittleThing or Nasty Gal outside of California between April 1, 2016 and June 17, 2022.",
-    "proof_required": "attestation",
-    "proof_details": "Listed as N/A on card",
+    "proof_required": "none",
+    "proof_details": null,
     "payout_structure": "flat",
     "payout_amount": {
-      "min": 10,
-      "max": 10,
+      "min": null,
+      "max": null,
       "currency": "USD"
     },
     "claim_deadline": null,
     "claim_form_url": "http://www.boohoonationwidepricingsettlement.com/",
     "is_closed": false,
-    "confidence": 0.8,
+    "confidence": 0.7,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-11-12T21:19:14.820655+00:00",
+    "last_verified_at": "2026-12-13T03:34:44.481323+00:00",
     "status": "live"
   },
   "https://www.firstcashsettlement.com/": {
@@ -475,8 +475,8 @@
     },
     "eligibility_criteria": "You may be able to claim a piece of this settlement if you took out a pawn loan with FirstCash between October 3, 2016 and six months after July 11, 2025.",
     "eligibility_source_quote": "You may be able to claim a piece of this settlement if you took out a pawn loan with FirstCash between October 3, 2016 and six months after July 11, 2025.",
-    "proof_required": "attestation",
-    "proof_details": "Listed as N/A on card",
+    "proof_required": "none",
+    "proof_details": null,
     "payout_structure": "unknown",
     "payout_amount": {
       "min": null,
@@ -486,10 +486,10 @@
     "claim_deadline": null,
     "claim_form_url": "https://www.firstcashsettlement.com/",
     "is_closed": false,
-    "confidence": 0.7,
+    "confidence": 0.65,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-11-12T21:19:14.820655+00:00",
+    "last_verified_at": "2026-12-13T03:34:44.481323+00:00",
     "status": "live"
   },
   "https://kiaengineclasssettlement.com/": {
@@ -499,8 +499,8 @@
       "start": null,
       "end": null
     },
-    "eligibility_criteria": "Drivers who bought or leased certain 2010\u20132020 Kia vehicles may be covered by this settlement.",
-    "eligibility_source_quote": "Drivers who bought or leased certain 2010\u20132020 Kia vehicles may be covered by this settlement.",
+    "eligibility_criteria": "Drivers who bought or leased certain 2010\u20132020 Kia vehicles may be covered.",
+    "eligibility_source_quote": "Drivers who bought or leased certain 2010\u20132020 Kia vehicles may be cover",
     "proof_required": "specific_doc",
     "proof_details": "Proof required (type not specified on card)",
     "payout_structure": "unknown",
@@ -512,11 +512,11 @@
     "claim_deadline": null,
     "claim_form_url": "https://kiaengineclasssettlement.com/",
     "is_closed": false,
-    "confidence": 0.7,
+    "confidence": 0.5,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-11-12T21:19:14.820655+00:00",
-    "status": "live"
+    "last_verified_at": "2026-12-13T03:34:44.481323+00:00",
+    "status": "needs_review"
   },
   "https://www.branfordmanorsettlement.com/": {
     "case_name": "Branford Manor Class Action Settlement",
@@ -538,10 +538,10 @@
     "claim_deadline": null,
     "claim_form_url": "https://www.branfordmanorsettlement.com/",
     "is_closed": false,
-    "confidence": 0.85,
+    "confidence": 0.8,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-11-12T21:19:14.820655+00:00",
+    "last_verified_at": "2026-12-13T03:34:44.481323+00:00",
     "status": "live"
   },
   "https://www.sanyosolarclaims.com/": {
@@ -564,10 +564,10 @@
     "claim_deadline": null,
     "claim_form_url": "https://www.sanyosolarclaims.com/",
     "is_closed": false,
-    "confidence": 0.7,
+    "confidence": 0.6,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-11-12T21:19:14.820655+00:00",
+    "last_verified_at": "2026-12-13T03:34:44.481323+00:00",
     "status": "live"
   },
   "https://www.gmfuelpumplitigation.com/": {
@@ -590,10 +590,10 @@
     "claim_deadline": null,
     "claim_form_url": "https://www.gmfuelpumplitigation.com/",
     "is_closed": false,
-    "confidence": 0.8,
+    "confidence": 0.7,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-11-12T21:19:14.820655+00:00",
+    "last_verified_at": "2026-12-13T03:34:44.481323+00:00",
     "status": "live"
   },
   "https://kycemeterysettlement.com/": {
@@ -616,10 +616,10 @@
     "claim_deadline": null,
     "claim_form_url": "https://kycemeterysettlement.com/",
     "is_closed": false,
-    "confidence": 0.8,
+    "confidence": 0.7,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-11-12T21:19:14.820655+00:00",
+    "last_verified_at": "2026-12-13T03:34:44.481323+00:00",
     "status": "live"
   },
   "https://fcarambrakesettlement.com/": {
@@ -642,10 +642,10 @@
     "claim_deadline": null,
     "claim_form_url": "https://fcarambrakesettlement.com/",
     "is_closed": false,
-    "confidence": 0.8,
+    "confidence": 0.7,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-11-12T21:19:14.820655+00:00",
+    "last_verified_at": "2026-12-13T03:34:44.481323+00:00",
     "status": "live"
   },
   "https://huuugesettlement.com/home": {
@@ -657,8 +657,8 @@
     },
     "eligibility_criteria": "If you made a purchase through Huuuge Casino or Billionaire Casino on or before January 23, 2025, you may be covered by this settlement.",
     "eligibility_source_quote": "If you made a purchase through Huuuge Casino or Billionaire Casino on or before January 23, 2025, you may be covered by this settlement.",
-    "proof_required": "attestation",
-    "proof_details": "Listed as N/A on card",
+    "proof_required": "none",
+    "proof_details": null,
     "payout_structure": "unknown",
     "payout_amount": {
       "min": null,
@@ -668,10 +668,10 @@
     "claim_deadline": null,
     "claim_form_url": "https://huuugesettlement.com/home",
     "is_closed": false,
-    "confidence": 0.8,
+    "confidence": 0.7,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-11-12T21:19:14.820655+00:00",
+    "last_verified_at": "2026-12-13T03:34:44.481323+00:00",
     "status": "live"
   },
   "https://www.dodgeslidingdoorlatchsettlement.com/": {
@@ -694,10 +694,10 @@
     "claim_deadline": null,
     "claim_form_url": "https://www.dodgeslidingdoorlatchsettlement.com/",
     "is_closed": false,
-    "confidence": 0.8,
+    "confidence": 0.7,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-11-12T21:19:14.820655+00:00",
+    "last_verified_at": "2026-12-13T03:34:44.481323+00:00",
     "status": "live"
   },
   "https://www.tlcsuspensionclaims.com/": {
@@ -720,10 +720,10 @@
     "claim_deadline": null,
     "claim_form_url": "https://www.tlcsuspensionclaims.com/",
     "is_closed": false,
-    "confidence": 0.8,
+    "confidence": 0.7,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-11-12T21:19:14.820655+00:00",
+    "last_verified_at": "2026-12-13T03:34:44.481323+00:00",
     "status": "live"
   },
   "https://natsdiscountticketsettlement.com/": {
@@ -737,7 +737,7 @@
     "eligibility_source_quote": "You may be included in this settlement if you bought a Washington Nationals ticket in the 2023 or 2024 season and were not eligible for the \"Millennial\" or \"Young Professional\" discount due to being 40 or older.",
     "proof_required": "none",
     "proof_details": null,
-    "payout_structure": "flat",
+    "payout_structure": "range",
     "payout_amount": {
       "min": 18,
       "max": null,
@@ -749,20 +749,20 @@
     "confidence": 0.8,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-11-12T21:19:14.820655+00:00",
+    "last_verified_at": "2026-12-13T03:34:44.481323+00:00",
     "status": "live"
   },
   "https://lincolncovidsettlement.com/": {
     "case_name": "Lincoln University - COVID Tuition Class Action Settlement",
     "administrator": null,
     "class_period": {
-      "start": null,
-      "end": null
+      "start": "2020-01-01",
+      "end": "2020-03-12"
     },
     "eligibility_criteria": "If you were a student enrolled at Lincoln University for the Spring 2020 semester, did not withdraw by March 12, 2020 and were not fully refunded for tuition or fees, you may be included in this settlement.",
     "eligibility_source_quote": "If you were a student enrolled at Lincoln University for the Spring 2020 semester, did not withdraw by March 12, 2020 and were not fully refunded for tuition or fees, you may be included in this settlement.",
-    "proof_required": "attestation",
-    "proof_details": "Listed as N/A on card",
+    "proof_required": "none",
+    "proof_details": null,
     "payout_structure": "unknown",
     "payout_amount": {
       "min": null,
@@ -775,7 +775,7 @@
     "confidence": 0.7,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-11-12T21:19:14.820655+00:00",
+    "last_verified_at": "2026-12-13T03:34:44.481323+00:00",
     "status": "live"
   },
   "https://www.outofnetworkhealthclaims.com/home": {
@@ -798,10 +798,10 @@
     "claim_deadline": null,
     "claim_form_url": "https://www.outofnetworkhealthclaims.com/home",
     "is_closed": false,
-    "confidence": 0.8,
+    "confidence": 0.7,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-11-12T21:19:14.820655+00:00",
+    "last_verified_at": "2026-12-13T03:34:44.481323+00:00",
     "status": "live"
   },
   "https://www.breckenridgefuturerefundprogram.com/": {
@@ -827,8 +827,8 @@
     "confidence": 0.5,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-11-12T21:19:14.820655+00:00",
-    "status": "needs_review"
+    "last_verified_at": "2026-12-13T03:34:44.481323+00:00",
+    "status": "closed"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/350000-ted-foundation-vppa-class-action-settlement/": {
     "case_name": "Sutton v. TED Foundation Inc., et al., Case No. 1:23-cv-09219-DEH",
@@ -1399,8 +1399,8 @@
     "confidence": 0.9,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-11-12T21:19:14.820655+00:00",
-    "status": "live"
+    "last_verified_at": "2026-12-13T03:34:44.481323+00:00",
+    "status": "closed"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/100m-equifax-fcra-violations-class-action-settlement/": {
     "case_name": "In re: Equifax Fair Credit Reporting Act Litigation, Case No. 1:22-cv-3072-LMM-CCB",
@@ -1529,8 +1529,8 @@
     "confidence": 0.82,
     "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/2m-bank-of-america-efta-violation-class-action-settlement",
     "source": "topclassactions",
-    "last_verified_at": "2026-11-15T11:38:39.052387+00:00",
-    "status": "live"
+    "last_verified_at": "2026-12-13T03:33:17.186797+00:00",
+    "status": "closed"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/20-5m-cvs-digital-privacy-class-action-settlement": {
     "case_name": "Brewer, et al. v. CVS Pharmacy Inc., et al., Case No. CACE-26-008094",
@@ -1581,8 +1581,8 @@
     "confidence": 0.88,
     "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/14-3m-adapthealth-improper-billing-class-action-settlement",
     "source": "topclassactions",
-    "last_verified_at": "2026-11-15T11:39:46.544786+00:00",
-    "status": "live"
+    "last_verified_at": "2026-12-13T03:33:17.186797+00:00",
+    "status": "closed"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/2-55m-fordham-university-covid-19-tuition-class-action-settlement": {
     "case_name": "Conley, et al. v. Fordham University, Case No. 810808/2025E",
@@ -1607,8 +1607,8 @@
     "confidence": 0.82,
     "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/2-55m-fordham-university-covid-19-tuition-class-action-settlement",
     "source": "topclassactions",
-    "last_verified_at": "2026-11-15T11:39:15.257081+00:00",
-    "status": "live"
+    "last_verified_at": "2026-12-13T03:33:17.186797+00:00",
+    "status": "closed"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/ford-transit-trail-defective-wheel-wells-class-action-settlement/": {
     "case_name": "Provo, et al. v. Ford Motor Co., Case No. 1:25-cv-00569-RGA",
@@ -1685,8 +1685,8 @@
     "confidence": 0.88,
     "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/4-6m-washington-gastroenterology-data-breach-class-action-settlement",
     "source": "topclassactions",
-    "last_verified_at": "2026-11-15T11:38:21.628493+00:00",
-    "status": "live"
+    "last_verified_at": "2026-12-13T03:33:17.186797+00:00",
+    "status": "closed"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/ford-transit-trail-defective-wheel-wells-class-action-settlement": {
     "case_name": "Provo, et al. v. Ford Motor Co., Case No. 1:25-cv-00569-RGA",
@@ -1711,8 +1711,8 @@
     "confidence": 0.85,
     "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/ford-transit-trail-defective-wheel-wells-class-action-settlement",
     "source": "topclassactions",
-    "last_verified_at": "2026-11-15T11:39:06.572180+00:00",
-    "status": "live"
+    "last_verified_at": "2026-12-13T03:33:17.186797+00:00",
+    "status": "closed"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/15m-bright-lending-unlawful-loans-class-action-settlement": {
     "case_name": "Dixon v. Gatzke, et al., Case No. 1:24-cv-11834",
@@ -1763,8 +1763,8 @@
     "confidence": 0.82,
     "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/15m-davita-data-breach-class-action-settlement",
     "source": "topclassactions",
-    "last_verified_at": "2026-11-15T11:38:10.676257+00:00",
-    "status": "live"
+    "last_verified_at": "2026-12-13T03:33:17.186797+00:00",
+    "status": "closed"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/2-55m-fordham-university-covid-19-tuition-class-action-settlement/": {
     "case_name": "Conley, et al. v. Fordham University, Case No. 810808/2025E",
@@ -1789,8 +1789,8 @@
     "confidence": 0.82,
     "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/2-55m-fordham-university-covid-19-tuition-class-action-settlement/",
     "source": "topclassactions",
-    "last_verified_at": "2026-11-15T11:38:48.414045+00:00",
-    "status": "live"
+    "last_verified_at": "2026-12-13T03:33:17.186797+00:00",
+    "status": "closed"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/3-9m-arcare-data-breach-class-action-settlement": {
     "case_name": "Hale, et al. v. Arcare Inc., Case No. 3:22-cv-00117-BSM",
@@ -1815,8 +1815,8 @@
     "confidence": 0.88,
     "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/3-9m-arcare-data-breach-class-action-settlement",
     "source": "topclassactions",
-    "last_verified_at": "2026-11-15T11:39:24.813664+00:00",
-    "status": "live"
+    "last_verified_at": "2026-12-13T03:33:17.186797+00:00",
+    "status": "closed"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/16-1m-columbia-university-data-breach-class-action-settlement": {
     "case_name": "In re: Columbia University Data Breach Litigation, Case No. 1:25-cv-05541 (PKC)",
@@ -1841,8 +1841,8 @@
     "confidence": 0.72,
     "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/16-1m-columbia-university-data-breach-class-action-settlement",
     "source": "topclassactions",
-    "last_verified_at": "2026-11-15T11:39:33.806495+00:00",
-    "status": "live"
+    "last_verified_at": "2026-12-13T03:33:17.186797+00:00",
+    "status": "closed"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/3-9m-arcare-data-breach-class-action-settlement/": {
     "case_name": "Hale, et al. v. Arcare Inc., Case No. 3:22-cv-00117-BSM",
@@ -1893,8 +1893,8 @@
     "confidence": 0.72,
     "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/16-1m-columbia-university-data-breach-class-action-settlement/",
     "source": "topclassactions",
-    "last_verified_at": "2026-11-15T11:38:30.386081+00:00",
-    "status": "live"
+    "last_verified_at": "2026-12-13T03:33:17.186797+00:00",
+    "status": "closed"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/11-24m-knotts-berry-farm-processing-fee-class-action-settlement": {
     "case_name": "Isayan v. Cedar Fair L.P., et al., Case No. 24STCV16212",
@@ -1919,8 +1919,8 @@
     "confidence": 0.88,
     "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/11-24m-knotts-berry-farm-processing-fee-class-action-settlement",
     "source": "topclassactions",
-    "last_verified_at": "2026-11-15T11:38:57.063374+00:00",
-    "status": "live"
+    "last_verified_at": "2026-12-13T03:33:17.186797+00:00",
+    "status": "closed"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/1-78m-fairmont-federal-credit-union-data-breach-class-action-settlement": {
     "case_name": "Butler v. Fairmont Federal Credit Union, Case No. 1:25-cv-00094-JPB",
@@ -1971,8 +1971,8 @@
     "confidence": 0.9,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-11-12T21:19:14.820655+00:00",
-    "status": "live"
+    "last_verified_at": "2026-12-13T03:34:44.481323+00:00",
+    "status": "closed"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/1-9m-academy-mortgage-data-breach-class-action-settlement/": {
     "case_name": "Stern, et al. v. Academy Mortgage Corporation, Case No. 2:24-cv-00015-DBB-DAO",
@@ -1997,8 +1997,8 @@
     "confidence": 0.82,
     "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/1-9m-academy-mortgage-data-breach-class-action-settlement/",
     "source": "topclassactions",
-    "last_verified_at": "2026-11-15T23:15:20.479601+00:00",
-    "status": "live"
+    "last_verified_at": "2026-12-13T03:33:17.186797+00:00",
+    "status": "closed"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/1-9m-academy-mortgage-data-breach-class-action-settlement": {
     "case_name": "Stern, et al. v. Academy Mortgage Corporation, Case No. 2:24-cv-00015-DBB-DAO",
@@ -2023,8 +2023,8 @@
     "confidence": 0.82,
     "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/1-9m-academy-mortgage-data-breach-class-action-settlement",
     "source": "topclassactions",
-    "last_verified_at": "2026-11-15T23:15:29.771616+00:00",
-    "status": "live"
+    "last_verified_at": "2026-12-13T03:33:17.186797+00:00",
+    "status": "closed"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/834000-nordstrom-job-listing-class-action-settlement": {
     "case_name": "Jens v. Nordstrom Inc., et al., Case No. 24-2-20400-8 SEA",
@@ -2049,8 +2049,8 @@
     "confidence": 0.85,
     "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/834000-nordstrom-job-listing-class-action-settlement",
     "source": "topclassactions",
-    "last_verified_at": "2026-11-15T23:15:11.718864+00:00",
-    "status": "live"
+    "last_verified_at": "2026-12-13T03:33:17.186797+00:00",
+    "status": "closed"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/benworth-capital-data-breach-class-action-settlement/": {
     "case_name": "Arreola, et al. v. Benworth Capital Partners LLC, Case No. CACE-26-012064",
@@ -2075,8 +2075,8 @@
     "confidence": 0.85,
     "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/benworth-capital-data-breach-class-action-settlement/",
     "source": "topclassactions",
-    "last_verified_at": "2026-11-15T23:15:39.221708+00:00",
-    "status": "live"
+    "last_verified_at": "2026-12-13T03:33:17.186797+00:00",
+    "status": "closed"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/benworth-capital-data-breach-class-action-settlement": {
     "case_name": "Arreola, et al. v. Benworth Capital Partners LLC, Case No. CACE-26-012064, in the Circuit Court of the 17th Judicial Circuit in and for Broward County, Florida",
@@ -2101,8 +2101,8 @@
     "confidence": 0.85,
     "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/benworth-capital-data-breach-class-action-settlement",
     "source": "topclassactions",
-    "last_verified_at": "2026-11-15T23:14:48.408443+00:00",
-    "status": "live"
+    "last_verified_at": "2026-12-13T03:33:17.186797+00:00",
+    "status": "closed"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/834000-nordstrom-job-listing-class-action-settlement/": {
     "case_name": "Jens v. Nordstrom Inc., et al., Case No. 24-2-20400-8 SEA",
@@ -2127,7 +2127,553 @@
     "confidence": 0.85,
     "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/834000-nordstrom-job-listing-class-action-settlement/",
     "source": "topclassactions",
-    "last_verified_at": "2026-11-15T23:14:59.918117+00:00",
+    "last_verified_at": "2026-12-13T03:33:17.186797+00:00",
+    "status": "closed"
+  },
+  "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/131-5m-doordash-unpaid-wages-regulatory-settlement/": {
+    "case_name": "New York City Department of Consumer and Worker Protection v. DoorDash Inc., Case No. 9458-2026-ADJC",
+    "administrator": "DCWP v. DoorDash Inc. Settlement, P.O. Box 26170, Santa Ana, CA 92799",
+    "class_period": {
+      "start": "2022-04-22",
+      "end": "2026-06-28"
+    },
+    "eligibility_criteria": "Delivery workers who performed trips in New York City and were identified by the New York City Department of Consumer and Worker Protection and DoorDash as being entitled to a payment under the settlement.",
+    "eligibility_source_quote": "The DoorDash settlement benefits delivery workers who performed trips in New York City and were identified by the New York City Department of Consumer and Worker Protection and DoorDash as being entitled to a payment under the settlement.",
+    "proof_required": "none",
+    "proof_details": "No claim form is required to receive a settlement payment. However, eligible workers can choose an electronic payment method by Jan. 27, 2027; otherwise, the settlement administrator will mail a check to their last known address.",
+    "payout_structure": "pro_rata",
+    "payout_amount": {
+      "min": null,
+      "max": null,
+      "currency": "USD"
+    },
+    "claim_deadline": "2027-01-27",
+    "claim_form_url": null,
+    "is_closed": false,
+    "confidence": 0.82,
+    "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/131-5m-doordash-unpaid-wages-regulatory-settlement/",
+    "source": "topclassactions",
+    "last_verified_at": "2026-12-13T03:30:38.664132+00:00",
+    "status": "live"
+  },
+  "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/3-3m-legacy-professionals-data-breach-class-action-settlement/": {
+    "case_name": "Johnson, et al. v. Legacy Professionals LLP, Case No. 2025CH00542",
+    "administrator": "Kroll Settlement Administration LLC",
+    "class_period": {
+      "start": "2024-04-01",
+      "end": null
+    },
+    "eligibility_criteria": "Individuals whose personal information was potentially compromised in a Legacy Professionals data breach in April 2024, including those who received a data breach notification.",
+    "eligibility_source_quote": "The class action settlement benefits individuals whose personal information was potentially compromised in a Legacy Professionals data breach in April 2024, including those who received a data breach notification.",
+    "proof_required": "receipt",
+    "proof_details": "Documentation of out-of-pocket losses, such as receipts, invoices, credit card statements, phone bills or other documentation. No documentation is required for the alternative $75 pro rata cash payment.",
+    "payout_structure": "range",
+    "payout_amount": {
+      "min": 75,
+      "max": 5000,
+      "currency": "USD"
+    },
+    "claim_deadline": "2027-01-12",
+    "claim_form_url": "https://www.lpdataincident.com",
+    "is_closed": false,
+    "confidence": 0.82,
+    "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/3-3m-legacy-professionals-data-breach-class-action-settlement/",
+    "source": "topclassactions",
+    "last_verified_at": "2026-12-13T03:30:47.975869+00:00",
+    "status": "live"
+  },
+  "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/3-3m-legacy-professionals-data-breach-class-action-settlement": {
+    "case_name": "Johnson, et al. v. Legacy Professionals LLP, Case No. 2025CH00542, in the Circuit Court of Cook County, Illinois",
+    "administrator": "Kroll Settlement Administration LLC",
+    "class_period": {
+      "start": "2024-04-01",
+      "end": null
+    },
+    "eligibility_criteria": "Individuals whose personal information was potentially compromised in a Legacy Professionals data breach in April 2024, including those who received a data breach notification.",
+    "eligibility_source_quote": "The class action settlement benefits individuals whose personal information was potentially compromised in a Legacy Professionals data breach in April 2024, including those who received a data breach notification.",
+    "proof_required": "receipt",
+    "proof_details": "Documentation of out-of-pocket losses, such as receipts, invoices, credit card statements, phone bills or other documentation. No documentation is required for the alternative $75 pro rata cash payment.",
+    "payout_structure": "range",
+    "payout_amount": {
+      "min": 75,
+      "max": 5000,
+      "currency": "USD"
+    },
+    "claim_deadline": "2027-01-12",
+    "claim_form_url": null,
+    "is_closed": false,
+    "confidence": 0.82,
+    "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/3-3m-legacy-professionals-data-breach-class-action-settlement",
+    "source": "topclassactions",
+    "last_verified_at": "2026-12-13T03:30:55.877350+00:00",
+    "status": "live"
+  },
+  "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/4-5m-retina-consultants-of-america-data-privacy-class-action-settlement": {
+    "case_name": "Goodman, et al. v. Illinois Retina Associates PLLC, et al., Case No. 2026-CH-05572, in the Circuit Court of Cook County, Illinois, County Department, Chancery Division",
+    "administrator": "Retina Settlement Administrator, P.O. Box 3958, Baton Rouge, LA 70821",
+    "class_period": {
+      "start": "2019-10-24",
+      "end": "2025-10-31"
+    },
+    "eligibility_criteria": "U.S. residents in two groups: a Portal subclass of individuals who accessed portal pages through any of the Retina Entities' websites during the alleged implementation period (Oct. 24, 2019, through Oct. 31, 2025), and a Visitor subclass of individuals who accessed any of the Retina Entities' websites during the same period and are not part of the Portal subclass, as reflected in available website interaction data.",
+    "eligibility_source_quote": "The class action settlement benefits U.S. residents in two groups: a Portal subclass of individuals who accessed portal pages through any of the Retina Entities' websites during the alleged implementation period (Oct. 24, 2019, through Oct. 31, 2025), and a Visitor subclass of individuals who accessed any of the Retina Entities' websites during the same period and are not part of the Portal subclass, as reflected in available website interaction data.",
+    "proof_required": "attestation",
+    "proof_details": "Class members must provide their name, address, email, phone number and the name of the Retina Entity website or portal they accessed.",
+    "payout_structure": "pro_rata",
+    "payout_amount": {
+      "min": null,
+      "max": null,
+      "currency": "USD"
+    },
+    "claim_deadline": "2027-01-15",
+    "claim_form_url": null,
+    "is_closed": false,
+    "confidence": 0.82,
+    "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/4-5m-retina-consultants-of-america-data-privacy-class-action-settlement",
+    "source": "topclassactions",
+    "last_verified_at": "2026-12-13T03:31:06.482613+00:00",
+    "status": "live"
+  },
+  "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/200k-philly-pops-ticket-refund-class-action-settlement": {
+    "case_name": "Callahan v. Encore Series Inc., et al., Case No. 2:24-cv-05495",
+    "administrator": "Callahan v. Encore Series Inc. c/o Settlement Administrator, P.O. Box 16, West Point, PA 19486",
+    "class_period": {
+      "start": "2023-02-17",
+      "end": "2023-06-25"
+    },
+    "eligibility_criteria": "Consumers who purchased or paid for tickets to one or more of the following concerts that were scheduled to be performed by The Philly Pops in 2023 but were canceled: Get Up, Stand Up: The Encyclopedia of Soul (Feb. 17-19, 2023); Pops Rocks Paul Simon, James Taylor & Billy Joel (March 24-26, 2023); Ella and Louis (April 21, 2023); A Sondheim Celebration (April 21-23, 2023); Pops Rocks Hollywood: Bohemian Rhapsody, Rock of Ages & Tommy (May 19-21, 2023); and Star Wars: A Galaxy of Music (June 23-25, 2023).",
+    "eligibility_source_quote": "The class action settlement benefits consumers who purchased or paid for tickets to one or more of the following concerts that were scheduled to be performed by The Philly Pops in 2023 but were canceled: Get Up, Stand Up: The Encyclopedia of Soul (Feb. 17-19, 2023); Pops Rocks Paul Simon, James Taylor & Billy Joel (March 24-26, 2023); Ella and Louis (April 21, 2023); A Sondheim Celebration (April 21-23, 2023); Pops Rocks Hollywood: Bohemian Rhapsody, Rock of Ages & Tommy (May 19-21, 2023); and Star Wars: A Galaxy of Music (June 23-25, 2023).",
+    "proof_required": "attestation",
+    "proof_details": "Proof of purchase is not required, but class members must provide their name, address, email address and the ticket order number(s) for the order(s) they are claiming.",
+    "payout_structure": "pro_rata",
+    "payout_amount": {
+      "min": null,
+      "max": null,
+      "currency": "USD"
+    },
+    "claim_deadline": "2027-02-09",
+    "claim_form_url": "https://www.PhillyPopsClassAction.com",
+    "is_closed": false,
+    "confidence": 0.85,
+    "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/200k-philly-pops-ticket-refund-class-action-settlement",
+    "source": "topclassactions",
+    "last_verified_at": "2026-12-13T03:31:20.116859+00:00",
+    "status": "live"
+  },
+  "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/131-5m-doordash-unpaid-wages-regulatory-settlement": {
+    "case_name": "New York City Department of Consumer and Worker Protection v. DoorDash Inc., Case No. 9458-2026-ADJC",
+    "administrator": "DCWP v. DoorDash Inc. Settlement, P.O. Box 26170, Santa Ana, CA 92799",
+    "class_period": {
+      "start": "2022-04-22",
+      "end": "2026-06-28"
+    },
+    "eligibility_criteria": "Delivery workers who performed trips in New York City and were identified by the New York City Department of Consumer and Worker Protection and DoorDash as being entitled to a payment under the settlement.",
+    "eligibility_source_quote": "The DoorDash settlement benefits delivery workers who performed trips in New York City and were identified by the New York City Department of Consumer and Worker Protection and DoorDash as being entitled to a payment under the settlement.",
+    "proof_required": "none",
+    "proof_details": "No claim form is required to receive a settlement payment. Eligible workers can choose an electronic payment method by Jan. 27, 2027; otherwise, the settlement administrator will mail a check to their last known address.",
+    "payout_structure": "pro_rata",
+    "payout_amount": {
+      "min": null,
+      "max": null,
+      "currency": "USD"
+    },
+    "claim_deadline": "2027-01-27",
+    "claim_form_url": null,
+    "is_closed": false,
+    "confidence": 0.82,
+    "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/131-5m-doordash-unpaid-wages-regulatory-settlement",
+    "source": "topclassactions",
+    "last_verified_at": "2026-12-13T03:31:30.207989+00:00",
+    "status": "live"
+  },
+  "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/5-25m-upgrade-website-tracking-class-action-settlement": {
+    "case_name": "Fisher v. Upgrade Inc., Case No. 26CA002450AX",
+    "administrator": "Kroll Settlement Administration LLC",
+    "class_period": {
+      "start": "2024-02-01",
+      "end": "2026-10-30"
+    },
+    "eligibility_criteria": "Individuals in the United States who created an Upgrade account and submitted an application through its websites or mobile app between Feb. 1, 2024, and Oct. 30, 2026.",
+    "eligibility_source_quote": "The class action settlement benefits individuals who created an account and submitted an application through Upgrade websites or mobile app between Feb. 1, 2024, and Oct. 30, 2026.",
+    "proof_required": "attestation",
+    "proof_details": "Claimants must provide the email address they used to create their Upgrade account.",
+    "payout_structure": "pro_rata",
+    "payout_amount": {
+      "min": null,
+      "max": 15,
+      "currency": "USD"
+    },
+    "claim_deadline": "2027-01-22",
+    "claim_form_url": "https://www.UpgradeWebsiteSettlement.com",
+    "is_closed": false,
+    "confidence": 0.82,
+    "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/5-25m-upgrade-website-tracking-class-action-settlement",
+    "source": "topclassactions",
+    "last_verified_at": "2026-12-13T03:31:38.809626+00:00",
+    "status": "live"
+  },
+  "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/5-47m-johnson-controls-data-breach-class-action-settlement": {
+    "case_name": "In re: Johnson Controls Inc. Data Incident Litigation, Case No. 25-cv-00955-BHL",
+    "administrator": "Kroll Settlement Administration LLC",
+    "class_period": {
+      "start": "2023-02-01",
+      "end": "2023-09-30"
+    },
+    "eligibility_criteria": "Individuals in the United States who were notified that their private information may have been compromised in a data breach involving Johnson Controls systems between Feb. 1 and Sept. 30, 2023.",
+    "eligibility_source_quote": "The Johnson Controls settlement benefits individuals in the United States who were notified that their private information may have been compromised in a data breach involving Johnson Controls systems between Feb. 1 and Sept. 30, 2023.",
+    "proof_required": "specific_doc",
+    "proof_details": "Documentation such as bank statements, credit card statements, invoices or receipts. Self-prepared documents must be accompanied by a signed and dated statement attesting to their truth and accuracy.",
+    "payout_structure": "range",
+    "payout_amount": {
+      "min": 50,
+      "max": 5000,
+      "currency": "USD"
+    },
+    "claim_deadline": "2027-02-01",
+    "claim_form_url": "https://www.JohnsonControlsDataSettlement.com",
+    "is_closed": false,
+    "confidence": 0.85,
+    "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/5-47m-johnson-controls-data-breach-class-action-settlement",
+    "source": "topclassactions",
+    "last_verified_at": "2026-12-13T03:31:47.487622+00:00",
+    "status": "live"
+  },
+  "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/bath-fitter-data-breach-class-action-settlement": {
+    "case_name": "Malaterre v. National Bath Systems LLC, Case No. 2:25-cv-00543-cr",
+    "administrator": "National Bath Systems Settlement Administrator, P.O. Box 5596, Portland, OR 97228-5596",
+    "class_period": {
+      "start": null,
+      "end": "2026-05-13"
+    },
+    "eligibility_criteria": "All U.S. residents who were employed by Bath Fitter or one of its affiliates on or before May 13, 2026, and whose personal information may have been accessed and/or acquired during the 2024 and 2026 security incidents.",
+    "eligibility_source_quote": "The class action settlement benefits all U.S. residents who were employed by Bath Fitter or one of its affiliates on or before May 13, 2026, and whose personal information may have been accessed and/or acquired during the 2024 and 2026 security incidents.",
+    "proof_required": "receipt",
+    "proof_details": "For out-of-pocket losses: name, current address, documentation (receipts or invoices) supporting the claim, and a brief description of the documentation explaining the nature of the loss if not apparent. For attested time: an attestation and a brief description of actions taken in response to the security incidents, along with time spent on each action.",
+    "payout_structure": "range",
+    "payout_amount": {
+      "min": 75,
+      "max": 4610,
+      "currency": "USD"
+    },
+    "claim_deadline": "2026-12-09",
+    "claim_form_url": null,
+    "is_closed": false,
+    "confidence": 0.82,
+    "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/bath-fitter-data-breach-class-action-settlement",
+    "source": "topclassactions",
+    "last_verified_at": "2026-12-13T03:31:57.667249+00:00",
+    "status": "live"
+  },
+  "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/12m-american-express-robocalls-class-action-settlement": {
+    "case_name": "Duke v. American Express Company, Case No. 4:23-cv-00125-RM-LCK",
+    "administrator": "Kroll Settlement Administration LLC",
+    "class_period": {
+      "start": "2019-03-13",
+      "end": "2025-07-11"
+    },
+    "eligibility_criteria": "Anyone in the United States who received a call from American Express using an artificial or prerecorded voice on a cellular phone number not assigned to an American Express account holder, from March 13, 2019, through July 11, 2025.",
+    "eligibility_source_quote": "The class action settlement benefits anyone in the United States who received a call from American Express using an artificial or prerecorded voice on a cellular phone number not assigned to an American Express account holder, from March 13, 2019, through July 11, 2025.",
+    "proof_required": "none",
+    "proof_details": "N/A listed under Proof of Purchase",
+    "payout_structure": "pro_rata",
+    "payout_amount": {
+      "min": null,
+      "max": null,
+      "currency": "USD"
+    },
+    "claim_deadline": "2027-01-21",
+    "claim_form_url": "https://www.AmexTelephoneSettlement.com",
+    "is_closed": false,
+    "confidence": 0.82,
+    "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/12m-american-express-robocalls-class-action-settlement",
+    "source": "topclassactions",
+    "last_verified_at": "2026-12-13T03:32:05.748398+00:00",
+    "status": "live"
+  },
+  "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/1-2m-7tabz-addiction-risk-class-action-settlement": {
+    "case_name": "S.C. v. 7Tabz Retail LLC, et al., Case No. 26CU001419N, in the Superior Court of California, County of San Diego",
+    "administrator": "7Tabz Settlement Administrator c/o RG/2 Claims Administration LLC",
+    "class_period": {
+      "start": "2024-01-01",
+      "end": "2026-10-23"
+    },
+    "eligibility_criteria": "Individuals in the United States who purchased one or more 7Tabz products for personal use, not resale, between Jan. 1, 2024, and Oct. 23, 2026. The settlement includes two groups: a direct-to-consumer class of individuals who purchased products directly from 7Tabz and a retail class of individuals who purchased 7-OH products exclusively at retail locations.",
+    "eligibility_source_quote": "The class action settlement benefits individuals in the United States who purchased one or more 7Tabz products for personal use, not resale, between Jan. 1, 2024, and Oct. 23, 2026. The settlement includes two groups: a direct-to-consumer class of individuals who purchased products directly from 7Tabz and a retail class of individuals who purchased 7-OH products exclusively at retail locations.",
+    "proof_required": "attestation",
+    "proof_details": "Retail class members must identify at least one place where they purchased the products (store name and city or website) via sworn statement. Direct-to-consumer class members may submit a receipt, order confirmation, or bank/credit card statement identifying the products as 7Tabz brand, showing amount paid, and reflecting a purchase during the class period; alternatively, a document not identifying the brand plus a photograph of the product packaging. Documented purchases allow up to $85 additional payment for both classes.",
+    "payout_structure": "range",
+    "payout_amount": {
+      "min": 40,
+      "max": 185,
+      "currency": "USD"
+    },
+    "claim_deadline": "2027-01-22",
+    "claim_form_url": "https://7TabzSettlement.com",
+    "is_closed": false,
+    "confidence": 0.88,
+    "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/1-2m-7tabz-addiction-risk-class-action-settlement",
+    "source": "topclassactions",
+    "last_verified_at": "2026-12-13T03:32:18.483329+00:00",
+    "status": "live"
+  },
+  "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/2m-ui-community-homecare-data-breach-class-action-settlement/": {
+    "case_name": "Grant v. UI Community HomeCare, Case No. CVCV086807",
+    "administrator": "UICH Data Security Incident Settlement c/o Settlement Administrator, 1650 Arch Street, Suite 2210, Philadelphia, PA 19103",
+    "class_period": {
+      "start": "2025-07-03",
+      "end": "2025-07-03"
+    },
+    "eligibility_criteria": "U.S. residents whose private information may have been compromised as a result of a UI Community HomeCare data breach on or about July 3, 2025, and who were sent a notice of data security incident by UI Community HomeCare or University of Iowa Health Care.",
+    "eligibility_source_quote": "The class action settlement benefits U.S. residents whose private information may have been compromised as a result of a UI Community HomeCare data breach on or about July 3, 2025, and who were sent a notice of data security incident by UI Community HomeCare or University of Iowa Health Care.",
+    "proof_required": "specific_doc",
+    "proof_details": "Documentation of losses, such as receipts, tax documents, legal forms or account statements",
+    "payout_structure": "range",
+    "payout_amount": {
+      "min": 0,
+      "max": 2000,
+      "currency": "USD"
+    },
+    "claim_deadline": "2027-01-24",
+    "claim_form_url": "https://www.HomeCareDataIncident.com",
+    "is_closed": false,
+    "confidence": 0.85,
+    "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/2m-ui-community-homecare-data-breach-class-action-settlement/",
+    "source": "topclassactions",
+    "last_verified_at": "2026-12-13T03:32:27.019409+00:00",
+    "status": "live"
+  },
+  "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/2m-ui-community-homecare-data-breach-class-action-settlement": {
+    "case_name": "Grant v. UI Community HomeCare, Case No. CVCV086807, in the Iowa District Court for Johnson County",
+    "administrator": "UICH Data Security Incident Settlement c/o Settlement Administrator, 1650 Arch Street, Suite 2210, Philadelphia, PA 19103",
+    "class_period": {
+      "start": "2025-07-03",
+      "end": "2025-07-03"
+    },
+    "eligibility_criteria": "U.S. residents whose private information may have been compromised as a result of a UI Community HomeCare data breach on or about July 3, 2025, and who were sent a notice of data security incident by UI Community HomeCare or University of Iowa Health Care.",
+    "eligibility_source_quote": "The class action settlement benefits U.S. residents whose private information may have been compromised as a result of a UI Community HomeCare data breach on or about July 3, 2025, and who were sent a notice of data security incident by UI Community HomeCare or University of Iowa Health Care.",
+    "proof_required": "receipt",
+    "proof_details": "Documentation of losses, such as receipts, tax documents, legal forms or account statements",
+    "payout_structure": "range",
+    "payout_amount": {
+      "min": null,
+      "max": 2000,
+      "currency": "USD"
+    },
+    "claim_deadline": "2027-01-24",
+    "claim_form_url": null,
+    "is_closed": false,
+    "confidence": 0.82,
+    "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/2m-ui-community-homecare-data-breach-class-action-settlement",
+    "source": "topclassactions",
+    "last_verified_at": "2026-12-13T03:32:36.215992+00:00",
+    "status": "live"
+  },
+  "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/1-2m-7tabz-addiction-risk-class-action-settlement/": {
+    "case_name": "S.C. v. 7Tabz Retail LLC, et al., Case No. 26CU001419N, in the Superior Court of California, County of San Diego",
+    "administrator": "7Tabz Settlement Administrator c/o RG/2 Claims Administration LLC",
+    "class_period": {
+      "start": "2024-01-01",
+      "end": "2026-10-23"
+    },
+    "eligibility_criteria": "Individuals in the United States who purchased one or more 7Tabz products for personal use, not resale, between Jan. 1, 2024, and Oct. 23, 2026. The settlement includes two groups: a direct-to-consumer class of individuals who purchased products directly from 7Tabz and a retail class of individuals who purchased 7-OH products exclusively at retail locations.",
+    "eligibility_source_quote": "The class action settlement benefits individuals in the United States who purchased one or more 7Tabz products for personal use, not resale, between Jan. 1, 2024, and Oct. 23, 2026. The settlement includes two groups: a direct-to-consumer class of individuals who purchased products directly from 7Tabz and a retail class of individuals who purchased 7-OH products exclusively at retail locations.",
+    "proof_required": "attestation",
+    "proof_details": "Retail class members must identify at least one place where they purchased the products (store name and city or website) via sworn statement; with documented proof they may claim up to $85 more. Direct-to-consumer class members may submit a receipt, order confirmation, or bank/credit card statement identifying the products as 7Tabz brand, showing the amount paid and reflecting a purchase during the class period; alternatively, a document not identifying the brand plus a photograph of the product packaging.",
+    "payout_structure": "range",
+    "payout_amount": {
+      "min": 40,
+      "max": 185,
+      "currency": "USD"
+    },
+    "claim_deadline": "2027-01-22",
+    "claim_form_url": "https://www.7TabzSettlement.com",
+    "is_closed": false,
+    "confidence": 0.88,
+    "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/1-2m-7tabz-addiction-risk-class-action-settlement/",
+    "source": "topclassactions",
+    "last_verified_at": "2026-12-13T03:32:48.495942+00:00",
+    "status": "live"
+  },
+  "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/74m-amgen-securities-class-action-settlement/": {
+    "case_name": "In re: Amgen Inc. Securities Litigation, Case No. 1:23-cv-02138-JPC-HJR",
+    "administrator": "Amgen Securities Settlement c/o Verita Global LLC",
+    "class_period": {
+      "start": "2020-07-29",
+      "end": "2022-04-27"
+    },
+    "eligibility_criteria": "All persons who purchased or otherwise acquired Amgen common stock between July 29, 2020, and April 27, 2022, and who were damaged by those purchases.",
+    "eligibility_source_quote": "The class action settlement benefits all persons who purchased or otherwise acquired Amgen common stock between July 29, 2020, and April 27, 2022, and who were damaged by those purchases.",
+    "proof_required": "specific_doc",
+    "proof_details": "Records of stock purchases and sales",
+    "payout_structure": "pro_rata",
+    "payout_amount": {
+      "min": 10,
+      "max": null,
+      "currency": "USD"
+    },
+    "claim_deadline": "2027-02-09",
+    "claim_form_url": "https://www.AmgenSecuritiesSettlement.com",
+    "is_closed": false,
+    "confidence": 0.85,
+    "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/74m-amgen-securities-class-action-settlement/",
+    "source": "topclassactions",
+    "last_verified_at": "2026-12-13T03:32:55.704250+00:00",
+    "status": "live"
+  },
+  "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/74m-amgen-securities-class-action-settlement": {
+    "case_name": "In re: Amgen Inc. Securities Litigation, Case No. 1:23-cv-02138-JPC-HJR",
+    "administrator": "Amgen Securities Settlement c/o Verita Global LLC",
+    "class_period": {
+      "start": "2020-07-29",
+      "end": "2022-04-27"
+    },
+    "eligibility_criteria": "All persons who purchased or otherwise acquired Amgen common stock between July 29, 2020, and April 27, 2022, and who were damaged by those purchases.",
+    "eligibility_source_quote": "The class action settlement benefits all persons who purchased or otherwise acquired Amgen common stock between July 29, 2020, and April 27, 2022, and who were damaged by those purchases.",
+    "proof_required": "specific_doc",
+    "proof_details": "Records of stock purchases and sales",
+    "payout_structure": "pro_rata",
+    "payout_amount": {
+      "min": 10,
+      "max": null,
+      "currency": "USD"
+    },
+    "claim_deadline": "2027-02-09",
+    "claim_form_url": "https://www.AmgenSecuritiesSettlement.com",
+    "is_closed": false,
+    "confidence": 0.85,
+    "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/74m-amgen-securities-class-action-settlement",
+    "source": "topclassactions",
+    "last_verified_at": "2026-12-13T03:33:03.305696+00:00",
+    "status": "live"
+  },
+  "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/11m-winix-air-purifier-class-action-settlement": {
+    "case_name": "Larrabee, et al. v. Winix America Inc., Case No. 528114/2026, in the Supreme Court of the State of New York, Kings County",
+    "administrator": "Winix Air Purifier Settlement c/o Settlement Administrator, P.O. Box 25191, Santa Ana, CA 92799",
+    "class_period": {
+      "start": "2020-09-19",
+      "end": "2026-10-07"
+    },
+    "eligibility_criteria": "Consumers who purchased a Winix air purifier and/or replacement filter marketed with 'True HEPA' and/or 'HEPA' language in the United States between Sept. 19, 2020, and Oct. 7, 2026. Covered products include, but are not limited to, Winix model numbers 6300, P300, 5300, 5500, 5500-2, 5300-2, 6300-2, AM90, C909, 9800, C535, C545 and C610, or Winix replacement filter packages identified as Filter A, Filter C, Filter H, Filter I, Filter Q, Filter S and Filter Z.",
+    "eligibility_source_quote": "The class action settlement benefits consumers who purchased a Winix air purifier and/or replacement filter marketed with 'True HEPA' and/or 'HEPA' language in the United States between Sept. 19, 2020, and Oct. 7, 2026. Covered products include, but are not limited to, Winix model numbers 6300, P300, 5300, 5500, 5500-2, 5300-2, 6300-2, AM90, C909, 9800, C535, C545 and C610, or Winix replacement filter packages identified as Filter A, Filter C, Filter H, Filter I, Filter Q, Filter S and Filter Z.",
+    "proof_required": "specific_doc",
+    "proof_details": "Class members who purchased the products from Amazon or Costco will need to enter a unique login ID on the claim form.",
+    "payout_structure": "pro_rata",
+    "payout_amount": {
+      "min": null,
+      "max": 12,
+      "currency": "USD"
+    },
+    "claim_deadline": "2027-02-04",
+    "claim_form_url": "https://HEPAAirFilterSettlement.com",
+    "is_closed": false,
+    "confidence": 0.82,
+    "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/11m-winix-air-purifier-class-action-settlement",
+    "source": "topclassactions",
+    "last_verified_at": "2026-12-13T03:33:16.186648+00:00",
+    "status": "live"
+  },
+  "https://www.smartphoneaisettlement.com/": {
+    "case_name": "iPhone - Siri Apple Intelligence Class Action Settlement",
+    "administrator": null,
+    "class_period": {
+      "start": "2024-06-10",
+      "end": "2025-03-29"
+    },
+    "eligibility_criteria": "You may be included in this settlement if you bought an iPhone 15 Pro, iPhone 15 Pro Max, or any iPhone 16 model between June 10, 2024 and March 29, 2025.",
+    "eligibility_source_quote": "You may be included in this settlement if you bought an iPhone 15 Pro, iPhone 15 Pro Max, or any iPhone 16 model between June 10, 2024 and March 29, 2025.",
+    "proof_required": "none",
+    "proof_details": null,
+    "payout_structure": "range",
+    "payout_amount": {
+      "min": null,
+      "max": 95,
+      "currency": "USD"
+    },
+    "claim_deadline": "2026-12-21",
+    "claim_form_url": "https://www.smartphoneaisettlement.com/",
+    "is_closed": false,
+    "confidence": 0.95,
+    "source_url": "https://www.classaction.org/settlements",
+    "source": "classaction_org",
+    "last_verified_at": "2026-12-13T03:34:44.481323+00:00",
+    "status": "live"
+  },
+  "https://www.fordtransittrailsettlement.com/": {
+    "case_name": "Ford Transit Trail Class Action Settlement",
+    "administrator": null,
+    "class_period": {
+      "start": null,
+      "end": "2024-06-01"
+    },
+    "eligibility_criteria": "You may be included in this settlement if you bought or leased a new Ford Transit Trail vehicle before June 1, 2024.",
+    "eligibility_source_quote": "You may be included in this settlement if you bought or leased a new Ford Transit Trail vehicle before June 1, 2024.",
+    "proof_required": "specific_doc",
+    "proof_details": "Proof required (type not specified on card)",
+    "payout_structure": "flat",
+    "payout_amount": {
+      "min": 6000,
+      "max": 6000,
+      "currency": "USD"
+    },
+    "claim_deadline": "2027-01-15",
+    "claim_form_url": "https://www.fordtransittrailsettlement.com/",
+    "is_closed": false,
+    "confidence": 0.9,
+    "source_url": "https://www.classaction.org/settlements",
+    "source": "classaction_org",
+    "last_verified_at": "2026-12-13T03:34:44.481323+00:00",
+    "status": "live"
+  },
+  "https://hepaairfiltersettlement.com/": {
+    "case_name": "Winix - Air Purifiers Class Action Settlement",
+    "administrator": null,
+    "class_period": {
+      "start": "2020-09-19",
+      "end": "2026-10-07"
+    },
+    "eligibility_criteria": "You may be included in this settlement if you bought a Winix air purifier or a replacement filter marketed with 'True HEPA' or 'HEPA' language between September 19, 2020 and October 7, 2026.",
+    "eligibility_source_quote": "You may be included in this settlement if you bought a Winix air purifier or a replacement filter marketed with \"True HEPA\" or \"HEPA\" language between September 19, 2020 and October 7, 2026.",
+    "proof_required": "specific_doc",
+    "proof_details": "Proof required (type not specified on card)",
+    "payout_structure": "range",
+    "payout_amount": {
+      "min": null,
+      "max": 12,
+      "currency": "USD"
+    },
+    "claim_deadline": "2027-02-04",
+    "claim_form_url": "https://hepaairfiltersettlement.com/",
+    "is_closed": false,
+    "confidence": 0.9,
+    "source_url": "https://www.classaction.org/settlements",
+    "source": "classaction_org",
+    "last_verified_at": "2026-12-13T03:34:44.481323+00:00",
+    "status": "live"
+  },
+  "https://www.settlement-claims.com/hondafuelpump/index.aspx": {
+    "case_name": "Honda, Acura - Fuel Pumps Class Action Settlement",
+    "administrator": null,
+    "class_period": {
+      "start": null,
+      "end": null
+    },
+    "eligibility_criteria": "You may be covered by this settlement if you owned or leased certain Honda or Acura vehicles equipped with low-pressure Denso fuel pumps.",
+    "eligibility_source_quote": "You may be covered by this settlement if you owned or leased certain Honda or Acura vehicles equipped with low-pressure Denso fuel pumps.",
+    "proof_required": "specific_doc",
+    "proof_details": "Proof required (type not specified on card)",
+    "payout_structure": "unknown",
+    "payout_amount": {
+      "min": null,
+      "max": null,
+      "currency": "USD"
+    },
+    "claim_deadline": null,
+    "claim_form_url": "https://www.settlement-claims.com/hondafuelpump/index.aspx",
+    "is_closed": false,
+    "confidence": 0.6,
+    "source_url": "https://www.classaction.org/settlements",
+    "source": "classaction_org",
+    "last_verified_at": "2026-12-13T03:34:44.481323+00:00",
     "status": "live"
   }
 }
