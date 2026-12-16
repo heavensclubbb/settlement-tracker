@@ -2361,8 +2361,8 @@
     "confidence": 0.82,
     "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/bath-fitter-data-breach-class-action-settlement",
     "source": "topclassactions",
-    "last_verified_at": "2026-12-16T12:58:48.607945+00:00",
-    "status": "live"
+    "last_verified_at": "2026-12-16T21:30:33.890591+00:00",
+    "status": "closed"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/12m-american-express-robocalls-class-action-settlement": {
     "case_name": "Duke v. American Express Company, Case No. 4:23-cv-00125-RM-LCK",
@@ -2439,8 +2439,8 @@
     "confidence": 0.85,
     "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/2m-ui-community-homecare-data-breach-class-action-settlement/",
     "source": "topclassactions",
-    "last_verified_at": "2026-12-16T13:00:20.040543+00:00",
-    "status": "live"
+    "last_verified_at": "2026-12-16T21:30:33.890591+00:00",
+    "status": "closed"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/2m-ui-community-homecare-data-breach-class-action-settlement": {
     "case_name": "Grant v. UI Community HomeCare, Case No. CVCV086807",
@@ -2726,6 +2726,58 @@
     "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/honda-denso-fuel-pump-class-action-settlement/",
     "source": "topclassactions",
     "last_verified_at": "2026-12-16T13:00:11.843215+00:00",
+    "status": "live"
+  },
+  "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/5-2m-gunton-tcpa-class-action-settlement/": {
+    "case_name": "Newell v. Gunton Corporation, Case No. GD-26-006545, in the Court of Common Pleas of Allegheny County, Pennsylvania",
+    "administrator": "Kroll Settlement Administration LLC",
+    "class_period": {
+      "start": "2021-10-24",
+      "end": "2026-10-07"
+    },
+    "eligibility_criteria": "Individuals in the United States who, between Oct. 24, 2021, and Oct. 7, 2026, received a call from Gunton to a telephone number associated with a business using an artificial voice or prerecorded message and/or received more than one call or text to a residential telephone number on the National Do Not Call Registry.",
+    "eligibility_source_quote": "The class action settlement benefits individuals in the United States who, between Oct. 24, 2021, and Oct. 7, 2026, received a call from Gunton to a telephone number associated with a business using an artificial voice or prerecorded message and/or received more than one call or text to a residential telephone number on the National Do Not Call Registry.",
+    "proof_required": "none",
+    "proof_details": "N/A listed under Proof of Purchase; no documentation requirement mentioned",
+    "payout_structure": "flat",
+    "payout_amount": {
+      "min": 35,
+      "max": 35,
+      "currency": "USD"
+    },
+    "claim_deadline": "2027-02-04",
+    "claim_form_url": "https://GCContractorTCPASettlement.com",
+    "is_closed": false,
+    "confidence": 0.88,
+    "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/5-2m-gunton-tcpa-class-action-settlement/",
+    "source": "topclassactions",
+    "last_verified_at": "2026-12-16T21:30:26.892019+00:00",
+    "status": "live"
+  },
+  "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/5-2m-gunton-tcpa-class-action-settlement": {
+    "case_name": "Newell v. Gunton Corporation, Case No. GD-26-006545, in the Court of Common Pleas of Allegheny County, Pennsylvania",
+    "administrator": "Kroll Settlement Administration LLC",
+    "class_period": {
+      "start": "2021-10-24",
+      "end": "2026-10-07"
+    },
+    "eligibility_criteria": "Individuals in the United States who, between Oct. 24, 2021, and Oct. 7, 2026, received a call from Gunton to a telephone number associated with a business using an artificial voice or prerecorded message and/or received more than one call or text to a residential telephone number on the National Do Not Call Registry.",
+    "eligibility_source_quote": "The class action settlement benefits individuals in the United States who, between Oct. 24, 2021, and Oct. 7, 2026, received a call from Gunton to a telephone number associated with a business using an artificial voice or prerecorded message and/or received more than one call or text to a residential telephone number on the National Do Not Call Registry.",
+    "proof_required": "none",
+    "proof_details": "N/A listed under Proof of Purchase",
+    "payout_structure": "flat",
+    "payout_amount": {
+      "min": 35,
+      "max": 35,
+      "currency": "USD"
+    },
+    "claim_deadline": "2027-02-04",
+    "claim_form_url": null,
+    "is_closed": false,
+    "confidence": 0.88,
+    "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/5-2m-gunton-tcpa-class-action-settlement",
+    "source": "topclassactions",
+    "last_verified_at": "2026-12-16T21:30:32.890389+00:00",
     "status": "live"
   }
 }
