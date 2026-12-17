@@ -252,10 +252,10 @@
     "claim_deadline": null,
     "claim_form_url": "https://domesticairclass.com/",
     "is_closed": false,
-    "confidence": 0.7,
+    "confidence": 0.75,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-12-16T01:44:39.068039+00:00",
+    "last_verified_at": "2026-12-17T01:59:33.480023+00:00",
     "status": "live"
   },
   "http://www.certainteedshinglesettlement.com/index.cfm": {
@@ -281,7 +281,7 @@
     "confidence": 0.65,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-12-16T01:44:39.068039+00:00",
+    "last_verified_at": "2026-12-17T01:59:33.480023+00:00",
     "status": "live"
   },
   "http://www.pexsystemsettlement.com/": {
@@ -307,7 +307,7 @@
     "confidence": 0.7,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-12-16T01:44:39.068039+00:00",
+    "last_verified_at": "2026-12-17T01:59:33.480023+00:00",
     "status": "live"
   },
   "https://www.zonoliteatticinsulation.com/Hm1.aspx": {
@@ -333,7 +333,7 @@
     "confidence": 0.65,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-12-16T01:44:39.068039+00:00",
+    "last_verified_at": "2026-12-17T01:59:33.480023+00:00",
     "status": "live"
   },
   "http://fordtransmissionsettlement.com/": {
@@ -356,10 +356,10 @@
     "claim_deadline": null,
     "claim_form_url": "http://fordtransmissionsettlement.com/",
     "is_closed": false,
-    "confidence": 0.65,
+    "confidence": 0.7,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-12-16T01:44:39.068039+00:00",
+    "last_verified_at": "2026-12-17T01:59:33.480023+00:00",
     "status": "live"
   },
   "https://www.steamerrecallsettlement.com/": {
@@ -382,10 +382,10 @@
     "claim_deadline": null,
     "claim_form_url": "https://www.steamerrecallsettlement.com/",
     "is_closed": false,
-    "confidence": 0.7,
+    "confidence": 0.75,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-12-16T01:44:39.068039+00:00",
+    "last_verified_at": "2026-12-17T01:59:33.480023+00:00",
     "status": "live"
   },
   "http://www.roguepathfinderqx60cvtsettlement.com/": {
@@ -411,7 +411,7 @@
     "confidence": 0.75,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-12-16T01:44:39.068039+00:00",
+    "last_verified_at": "2026-12-17T01:59:33.480023+00:00",
     "status": "live"
   },
   "https://www.theranoslawsuit.com/": {
@@ -434,10 +434,10 @@
     "claim_deadline": null,
     "claim_form_url": "https://www.theranoslawsuit.com/",
     "is_closed": false,
-    "confidence": 0.7,
+    "confidence": 0.75,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-12-16T01:44:39.068039+00:00",
+    "last_verified_at": "2026-12-17T01:59:33.480023+00:00",
     "status": "live"
   },
   "http://www.boohoonationwidepricingsettlement.com/": {
@@ -463,7 +463,7 @@
     "confidence": 0.7,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-12-16T01:44:39.068039+00:00",
+    "last_verified_at": "2026-12-17T01:59:33.480023+00:00",
     "status": "live"
   },
   "https://www.firstcashsettlement.com/": {
@@ -489,7 +489,7 @@
     "confidence": 0.7,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-12-16T01:44:39.068039+00:00",
+    "last_verified_at": "2026-12-17T01:59:33.480023+00:00",
     "status": "live"
   },
   "https://kiaengineclasssettlement.com/": {
@@ -512,10 +512,10 @@
     "claim_deadline": null,
     "claim_form_url": "https://kiaengineclasssettlement.com/",
     "is_closed": false,
-    "confidence": 0.6,
+    "confidence": 0.65,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-12-16T01:44:39.068039+00:00",
+    "last_verified_at": "2026-12-17T01:59:33.480023+00:00",
     "status": "live"
   },
   "https://www.branfordmanorsettlement.com/": {
@@ -538,10 +538,10 @@
     "claim_deadline": null,
     "claim_form_url": "https://www.branfordmanorsettlement.com/",
     "is_closed": false,
-    "confidence": 0.85,
+    "confidence": 0.8,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-12-16T01:44:39.068039+00:00",
+    "last_verified_at": "2026-12-17T01:59:33.480023+00:00",
     "status": "live"
   },
   "https://www.sanyosolarclaims.com/": {
@@ -567,7 +567,7 @@
     "confidence": 0.65,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-12-16T01:44:39.068039+00:00",
+    "last_verified_at": "2026-12-17T01:59:33.480023+00:00",
     "status": "live"
   },
   "https://www.gmfuelpumplitigation.com/": {
@@ -593,7 +593,7 @@
     "confidence": 0.75,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-12-16T01:44:39.068039+00:00",
+    "last_verified_at": "2026-12-17T01:59:33.480023+00:00",
     "status": "live"
   },
   "https://kycemeterysettlement.com/": {
@@ -616,10 +616,10 @@
     "claim_deadline": null,
     "claim_form_url": "https://kycemeterysettlement.com/",
     "is_closed": false,
-    "confidence": 0.8,
+    "confidence": 0.75,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-12-16T01:44:39.068039+00:00",
+    "last_verified_at": "2026-12-17T01:59:33.480023+00:00",
     "status": "live"
   },
   "https://fcarambrakesettlement.com/": {
@@ -645,7 +645,7 @@
     "confidence": 0.75,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-12-16T01:44:39.068039+00:00",
+    "last_verified_at": "2026-12-17T01:59:33.480023+00:00",
     "status": "live"
   },
   "https://huuugesettlement.com/home": {
@@ -671,7 +671,7 @@
     "confidence": 0.75,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-12-16T01:44:39.068039+00:00",
+    "last_verified_at": "2026-12-17T01:59:33.480023+00:00",
     "status": "live"
   },
   "https://www.dodgeslidingdoorlatchsettlement.com/": {
@@ -697,7 +697,7 @@
     "confidence": 0.75,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-12-16T01:44:39.068039+00:00",
+    "last_verified_at": "2026-12-17T01:59:33.480023+00:00",
     "status": "live"
   },
   "https://www.tlcsuspensionclaims.com/": {
@@ -720,10 +720,10 @@
     "claim_deadline": null,
     "claim_form_url": "https://www.tlcsuspensionclaims.com/",
     "is_closed": false,
-    "confidence": 0.8,
+    "confidence": 0.75,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-12-16T01:44:39.068039+00:00",
+    "last_verified_at": "2026-12-17T01:59:33.480023+00:00",
     "status": "live"
   },
   "https://natsdiscountticketsettlement.com/": {
@@ -746,11 +746,11 @@
     "claim_deadline": null,
     "claim_form_url": "https://natsdiscountticketsettlement.com/",
     "is_closed": false,
-    "confidence": 0.55,
+    "confidence": 0.6,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-12-16T01:44:39.068039+00:00",
-    "status": "needs_review"
+    "last_verified_at": "2026-12-17T01:59:33.480023+00:00",
+    "status": "live"
   },
   "https://lincolncovidsettlement.com/": {
     "case_name": "Lincoln University - COVID Tuition Class Action Settlement",
@@ -775,7 +775,7 @@
     "confidence": 0.7,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-12-16T01:44:39.068039+00:00",
+    "last_verified_at": "2026-12-17T01:59:33.480023+00:00",
     "status": "live"
   },
   "https://www.outofnetworkhealthclaims.com/home": {
@@ -801,7 +801,7 @@
     "confidence": 0.7,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-12-16T01:44:39.068039+00:00",
+    "last_verified_at": "2026-12-17T01:59:33.480023+00:00",
     "status": "live"
   },
   "https://www.breckenridgefuturerefundprogram.com/": {
@@ -2595,7 +2595,7 @@
     "confidence": 0.95,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-12-16T01:44:39.068039+00:00",
+    "last_verified_at": "2026-12-17T01:59:33.480023+00:00",
     "status": "live"
   },
   "https://www.fordtransittrailsettlement.com/": {
@@ -2621,7 +2621,7 @@
     "confidence": 0.9,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-12-16T01:44:39.068039+00:00",
+    "last_verified_at": "2026-12-17T01:59:33.480023+00:00",
     "status": "live"
   },
   "https://hepaairfiltersettlement.com/": {
@@ -2644,10 +2644,10 @@
     "claim_deadline": "2027-02-04",
     "claim_form_url": "https://hepaairfiltersettlement.com/",
     "is_closed": false,
-    "confidence": 0.95,
+    "confidence": 0.9,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-12-16T01:44:39.068039+00:00",
+    "last_verified_at": "2026-12-17T01:59:33.480023+00:00",
     "status": "live"
   },
   "https://www.settlement-claims.com/hondafuelpump/index.aspx": {
@@ -2670,10 +2670,10 @@
     "claim_deadline": null,
     "claim_form_url": "https://www.settlement-claims.com/hondafuelpump/index.aspx",
     "is_closed": false,
-    "confidence": 0.6,
+    "confidence": 0.65,
     "source_url": "https://www.classaction.org/settlements",
     "source": "classaction_org",
-    "last_verified_at": "2026-12-16T01:44:39.068039+00:00",
+    "last_verified_at": "2026-12-17T01:59:33.480023+00:00",
     "status": "live"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/honda-denso-fuel-pump-class-action-settlement": {
