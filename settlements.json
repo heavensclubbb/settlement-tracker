@@ -2140,7 +2140,7 @@
     "eligibility_criteria": "Delivery workers who performed trips in New York City and were identified by the New York City Department of Consumer and Worker Protection and DoorDash as being entitled to a payment under the settlement.",
     "eligibility_source_quote": "The DoorDash settlement benefits delivery workers who performed trips in New York City and were identified by the New York City Department of Consumer and Worker Protection and DoorDash as being entitled to a payment under the settlement.",
     "proof_required": "none",
-    "proof_details": "No claim form is required to receive a settlement payment. However, eligible workers can choose an electronic payment method by Jan. 27, 2027; otherwise, the settlement administrator will mail a check to their last known address.",
+    "proof_details": "No claim form is required to receive a settlement payment. Eligible workers can choose an electronic payment method by Jan. 27, 2027; otherwise, the settlement administrator will mail a check to their last known address.",
     "payout_structure": "pro_rata",
     "payout_amount": {
       "min": null,
@@ -2148,12 +2148,12 @@
       "currency": "USD"
     },
     "claim_deadline": "2027-01-27",
-    "claim_form_url": "NYCDoorDashSettlement.com",
+    "claim_form_url": "https://NYCDoorDashSettlement.com",
     "is_closed": false,
     "confidence": 0.82,
     "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/131-5m-doordash-unpaid-wages-regulatory-settlement/",
     "source": "topclassactions",
-    "last_verified_at": "2026-12-16T12:59:28.521810+00:00",
+    "last_verified_at": "2026-12-17T15:31:20.185616+00:00",
     "status": "live"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/3-3m-legacy-professionals-data-breach-class-action-settlement/": {
@@ -2179,11 +2179,11 @@
     "confidence": 0.82,
     "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/3-3m-legacy-professionals-data-breach-class-action-settlement/",
     "source": "topclassactions",
-    "last_verified_at": "2026-12-16T12:59:10.986166+00:00",
+    "last_verified_at": "2026-12-17T15:30:30.357800+00:00",
     "status": "live"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/3-3m-legacy-professionals-data-breach-class-action-settlement": {
-    "case_name": "Johnson, et al. v. Legacy Professionals LLP, Case No. 2025CH00542, in the Circuit Court of Cook County, Illinois",
+    "case_name": "Johnson, et al. v. Legacy Professionals LLP, Case No. 2025CH00542",
     "administrator": "Kroll Settlement Administration LLC",
     "class_period": {
       "start": "2024-04-01",
@@ -2192,7 +2192,7 @@
     "eligibility_criteria": "Individuals whose personal information was potentially compromised in a Legacy Professionals data breach in April 2024, including those who received a data breach notification.",
     "eligibility_source_quote": "The class action settlement benefits individuals whose personal information was potentially compromised in a Legacy Professionals data breach in April 2024, including those who received a data breach notification.",
     "proof_required": "receipt",
-    "proof_details": "Documentation of out-of-pocket losses, such as receipts, invoices, credit card statements, phone bills or other documentation. No documentation is required for the alternative $75 pro rata cash payment.",
+    "proof_details": "Documentation of out-of-pocket losses, such as receipts, invoices, credit card statements, phone bills or other documentation. No documentation is required for the alternative $75 cash payment.",
     "payout_structure": "range",
     "payout_amount": {
       "min": 75,
@@ -2202,15 +2202,15 @@
     "claim_deadline": "2027-01-12",
     "claim_form_url": null,
     "is_closed": false,
-    "confidence": 0.82,
+    "confidence": 0.85,
     "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/3-3m-legacy-professionals-data-breach-class-action-settlement",
     "source": "topclassactions",
-    "last_verified_at": "2026-12-16T12:58:38.480585+00:00",
+    "last_verified_at": "2026-12-17T15:29:36.792783+00:00",
     "status": "live"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/4-5m-retina-consultants-of-america-data-privacy-class-action-settlement": {
-    "case_name": "Goodman, et al. v. Illinois Retina Associates PLLC, et al., Case No. 2026-CH-05572, in the Circuit Court of Cook County, Illinois, County Department, Chancery Division",
-    "administrator": "Retina Settlement Administrator, P.O. Box 3958, Baton Rouge, LA 70821",
+    "case_name": "Goodman, et al. v. Illinois Retina Associates PLLC, et al., Case No. 2026-CH-05572",
+    "administrator": "Retina Settlement Administrator",
     "class_period": {
       "start": "2019-10-24",
       "end": "2025-10-31"
@@ -2226,12 +2226,12 @@
       "currency": "USD"
     },
     "claim_deadline": "2027-01-15",
-    "claim_form_url": null,
+    "claim_form_url": "https://www.RetinaSettlement.com",
     "is_closed": false,
     "confidence": 0.82,
     "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/4-5m-retina-consultants-of-america-data-privacy-class-action-settlement",
     "source": "topclassactions",
-    "last_verified_at": "2026-12-16T13:00:47.472649+00:00",
+    "last_verified_at": "2026-12-17T15:30:39.304836+00:00",
     "status": "live"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/200k-philly-pops-ticket-refund-class-action-settlement": {
@@ -2252,12 +2252,12 @@
       "currency": "USD"
     },
     "claim_deadline": "2027-02-09",
-    "claim_form_url": "https://www.phillypopsclassaction.com",
+    "claim_form_url": "https://www.PhillyPopsClassAction.com",
     "is_closed": false,
-    "confidence": 0.82,
+    "confidence": 0.85,
     "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/200k-philly-pops-ticket-refund-class-action-settlement",
     "source": "topclassactions",
-    "last_verified_at": "2026-12-16T12:59:02.676160+00:00",
+    "last_verified_at": "2026-12-17T15:30:52.468957+00:00",
     "status": "live"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/131-5m-doordash-unpaid-wages-regulatory-settlement": {
@@ -2270,7 +2270,7 @@
     "eligibility_criteria": "Delivery workers who performed trips in New York City and were identified by the New York City Department of Consumer and Worker Protection and DoorDash as being entitled to a payment under the settlement.",
     "eligibility_source_quote": "The DoorDash settlement benefits delivery workers who performed trips in New York City and were identified by the New York City Department of Consumer and Worker Protection and DoorDash as being entitled to a payment under the settlement.",
     "proof_required": "none",
-    "proof_details": "No claim form is required to receive a settlement payment. However, eligible workers can choose an electronic payment method by Jan. 27, 2027; otherwise, the settlement administrator will mail a check to their last known address.",
+    "proof_details": "No claim form is required to receive a settlement payment. Eligible workers can choose an electronic payment method by Jan. 27, 2027; otherwise, the settlement administrator will mail a check to their last known address.",
     "payout_structure": "pro_rata",
     "payout_amount": {
       "min": null,
@@ -2278,22 +2278,22 @@
       "currency": "USD"
     },
     "claim_deadline": "2027-01-27",
-    "claim_form_url": null,
+    "claim_form_url": "https://NYCDoorDashSettlement.com",
     "is_closed": false,
     "confidence": 0.82,
     "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/131-5m-doordash-unpaid-wages-regulatory-settlement",
     "source": "topclassactions",
-    "last_verified_at": "2026-12-16T13:00:37.087182+00:00",
+    "last_verified_at": "2026-12-17T15:31:02.227081+00:00",
     "status": "live"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/5-25m-upgrade-website-tracking-class-action-settlement": {
-    "case_name": "Fisher v. Upgrade Inc., Case No. 26CA002450AX",
+    "case_name": "Fisher v. Upgrade Inc., Case No. 26CA002450AX, in the Circuit Court for the Fifth Judicial Circuit, Marion County, Florida",
     "administrator": "Kroll Settlement Administration LLC",
     "class_period": {
       "start": "2024-02-01",
       "end": "2026-10-30"
     },
-    "eligibility_criteria": "Individuals who created an account and submitted an application through Upgrade websites or mobile app between Feb. 1, 2024, and Oct. 30, 2026.",
+    "eligibility_criteria": "Individuals in the United States who created an Upgrade account and submitted an application through its websites or mobile app between Feb. 1, 2024, and Oct. 30, 2026.",
     "eligibility_source_quote": "The class action settlement benefits individuals who created an account and submitted an application through Upgrade websites or mobile app between Feb. 1, 2024, and Oct. 30, 2026.",
     "proof_required": "attestation",
     "proof_details": "Claimants must provide the email address they used to create their Upgrade account.",
@@ -2304,12 +2304,12 @@
       "currency": "USD"
     },
     "claim_deadline": "2027-01-22",
-    "claim_form_url": "https://UpgradeWebsiteSettlement.com",
+    "claim_form_url": "https://www.UpgradeWebsiteSettlement.com",
     "is_closed": false,
-    "confidence": 0.82,
+    "confidence": 0.85,
     "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/5-25m-upgrade-website-tracking-class-action-settlement",
     "source": "topclassactions",
-    "last_verified_at": "2026-12-16T13:00:54.605663+00:00",
+    "last_verified_at": "2026-12-17T15:29:45.052257+00:00",
     "status": "live"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/5-47m-johnson-controls-data-breach-class-action-settlement": {
@@ -2335,7 +2335,7 @@
     "confidence": 0.88,
     "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/5-47m-johnson-controls-data-breach-class-action-settlement",
     "source": "topclassactions",
-    "last_verified_at": "2026-12-16T12:59:56.135715+00:00",
+    "last_verified_at": "2026-12-17T15:30:14.260142+00:00",
     "status": "live"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/bath-fitter-data-breach-class-action-settlement": {
@@ -2371,7 +2371,7 @@
       "start": "2019-03-13",
       "end": "2025-07-11"
     },
-    "eligibility_criteria": "Anyone in the United States who received a call from American Express using an artificial or prerecorded voice on a cellular phone number not assigned to an American Express account holder, from March 13, 2019, through July 11, 2025.",
+    "eligibility_criteria": "Individuals in the United States who received a call from American Express using an artificial or prerecorded voice on a cellular phone number not assigned to an American Express account holder, from March 13, 2019, through July 11, 2025.",
     "eligibility_source_quote": "The class action settlement benefits anyone in the United States who received a call from American Express using an artificial or prerecorded voice on a cellular phone number not assigned to an American Express account holder, from March 13, 2019, through July 11, 2025.",
     "proof_required": "none",
     "proof_details": "N/A listed under Proof of Purchase",
@@ -2382,16 +2382,16 @@
       "currency": "USD"
     },
     "claim_deadline": "2027-01-21",
-    "claim_form_url": "https://AmexTelephoneSettlement.com",
+    "claim_form_url": "https://www.AmexTelephoneSettlement.com",
     "is_closed": false,
-    "confidence": 0.85,
+    "confidence": 0.82,
     "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/12m-american-express-robocalls-class-action-settlement",
     "source": "topclassactions",
-    "last_verified_at": "2026-12-16T12:58:30.487491+00:00",
+    "last_verified_at": "2026-12-17T15:29:20.508517+00:00",
     "status": "live"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/1-2m-7tabz-addiction-risk-class-action-settlement": {
-    "case_name": "S.C. v. 7Tabz Retail LLC, et al., Case No. 26CU001419N, in the Superior Court of California, County of San Diego",
+    "case_name": "S.C. v. 7Tabz Retail LLC, et al., Case No. 26CU001419N",
     "administrator": "7Tabz Settlement Administrator c/o RG/2 Claims Administration LLC",
     "class_period": {
       "start": "2024-01-01",
@@ -2399,8 +2399,8 @@
     },
     "eligibility_criteria": "Individuals in the United States who purchased one or more 7Tabz products for personal use, not resale, between Jan. 1, 2024, and Oct. 23, 2026. The settlement includes two groups: a direct-to-consumer class of individuals who purchased products directly from 7Tabz and a retail class of individuals who purchased 7-OH products exclusively at retail locations.",
     "eligibility_source_quote": "The class action settlement benefits individuals in the United States who purchased one or more 7Tabz products for personal use, not resale, between Jan. 1, 2024, and Oct. 23, 2026. The settlement includes two groups: a direct-to-consumer class of individuals who purchased products directly from 7Tabz and a retail class of individuals who purchased 7-OH products exclusively at retail locations.",
-    "proof_required": "attestation",
-    "proof_details": "Retail class members must identify at least one place where they purchased the products, such as a store name and city or a website. Direct-to-consumer class members may submit a receipt, order confirmation or bank or credit card statement that identifies the products as 7Tabz brand, shows the amount paid and reflects a purchase during the class period. Alternatively, they may submit a document that does not identify the 7Tabz brand, along with a photograph of the product packaging.",
+    "proof_required": "receipt",
+    "proof_details": "Retail class members must identify at least one place where they purchased the products (store name and city or website) via sworn statement \u2014 no receipt required for base $40 claim. Direct-to-consumer class members may submit a receipt, order confirmation or bank or credit card statement identifying the products as 7Tabz brand, showing the amount paid and reflecting a purchase during the class period; alternatively, a document not identifying the brand plus a photograph of product packaging. Both classes may submit documented purchase proof to claim up to $85 additional.",
     "payout_structure": "range",
     "payout_amount": {
       "min": 40,
@@ -2408,12 +2408,12 @@
       "currency": "USD"
     },
     "claim_deadline": "2027-01-22",
-    "claim_form_url": null,
+    "claim_form_url": "https://7TabzSettlement.com",
     "is_closed": false,
     "confidence": 0.88,
     "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/1-2m-7tabz-addiction-risk-class-action-settlement",
     "source": "topclassactions",
-    "last_verified_at": "2026-12-16T12:59:47.548981+00:00",
+    "last_verified_at": "2026-12-17T15:30:05.733761+00:00",
     "status": "live"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/2m-ui-community-homecare-data-breach-class-action-settlement/": {
@@ -2455,7 +2455,7 @@
     "proof_details": "Documentation of losses, such as receipts, tax documents, legal forms or account statements. A valid email address is required to claim credit monitoring.",
     "payout_structure": "range",
     "payout_amount": {
-      "min": 0,
+      "min": null,
       "max": 2000,
       "currency": "USD"
     },
@@ -2465,7 +2465,7 @@
     "confidence": 0.88,
     "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/2m-ui-community-homecare-data-breach-class-action-settlement",
     "source": "topclassactions",
-    "last_verified_at": "2026-12-16T12:59:36.239670+00:00",
+    "last_verified_at": "2026-12-17T15:29:28.756014+00:00",
     "status": "live"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/1-2m-7tabz-addiction-risk-class-action-settlement/": {
@@ -2507,7 +2507,7 @@
     "proof_details": "Records of stock purchases and sales",
     "payout_structure": "pro_rata",
     "payout_amount": {
-      "min": 10,
+      "min": null,
       "max": null,
       "currency": "USD"
     },
@@ -2517,7 +2517,7 @@
     "confidence": 0.88,
     "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/74m-amgen-securities-class-action-settlement/",
     "source": "topclassactions",
-    "last_verified_at": "2026-12-16T13:00:27.067010+00:00",
+    "last_verified_at": "2026-12-17T15:29:10.301721+00:00",
     "status": "live"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/74m-amgen-securities-class-action-settlement": {
@@ -2540,10 +2540,10 @@
     "claim_deadline": "2027-02-09",
     "claim_form_url": "https://www.AmgenSecuritiesSettlement.com",
     "is_closed": false,
-    "confidence": 0.85,
+    "confidence": 0.88,
     "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/74m-amgen-securities-class-action-settlement",
     "source": "topclassactions",
-    "last_verified_at": "2026-12-16T13:00:03.628590+00:00",
+    "last_verified_at": "2026-12-17T15:30:21.968628+00:00",
     "status": "live"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/11m-winix-air-purifier-class-action-settlement": {
@@ -2694,17 +2694,17 @@
       "currency": "USD"
     },
     "claim_deadline": null,
-    "claim_form_url": "HondaFuelPumpsSettlement.com",
+    "claim_form_url": "https://www.HondaFuelPumpsSettlement.com",
     "is_closed": false,
-    "confidence": 0.62,
+    "confidence": 0.55,
     "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/honda-denso-fuel-pump-class-action-settlement",
     "source": "topclassactions",
-    "last_verified_at": "2026-12-16T12:59:19.588213+00:00",
-    "status": "live"
+    "last_verified_at": "2026-12-17T15:31:11.131188+00:00",
+    "status": "needs_review"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/honda-denso-fuel-pump-class-action-settlement/": {
     "case_name": "Oliver, et al. v. American Honda Motor Co. Inc., et al., Case No. 5:20-cv-00666-MHH",
-    "administrator": "Oliver v. Honda Notice Administrator, P.O. Box 2774, Portland, OR 97208-2774",
+    "administrator": "Oliver v. Honda",
     "class_period": {
       "start": null,
       "end": null
@@ -2720,12 +2720,12 @@
       "currency": "USD"
     },
     "claim_deadline": null,
-    "claim_form_url": null,
+    "claim_form_url": "https://www.HondaFuelPumpsSettlement.com",
     "is_closed": false,
     "confidence": 0.62,
     "source_url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/honda-denso-fuel-pump-class-action-settlement/",
     "source": "topclassactions",
-    "last_verified_at": "2026-12-16T13:00:11.843215+00:00",
+    "last_verified_at": "2026-12-17T15:29:53.247723+00:00",
     "status": "live"
   },
   "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/5-2m-gunton-tcpa-class-action-settlement/": {
